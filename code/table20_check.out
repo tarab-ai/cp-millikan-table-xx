@@ -1,0 +1,12 @@
+means 61.1390 61.1196
+rms A all 0.0345 set-aside 0.0237 ; B 0.0305 0.0154
+within .025: A 41 B 52
+regression coef 0.821 se 0.091
+B-rule outliers [(np.int64(1), np.float64(0.101)), (np.int64(5), np.float64(0.101)), (np.int64(7), np.float64(0.102)), (np.int64(15), np.float64(0.073)), (np.int64(17), np.float64(-0.072)), (np.int64(54), np.float64(-0.078))]
+rows15,17 rule B 60.997 61.072 printed 61.07 61.00
+e1^(2/3) from printed e1 vs printed col, rows diff>.025: [(np.int64(1), np.float64(0.057)), (np.int64(25), np.float64(0.028)), (np.int64(26), np.float64(0.079)), (np.int64(41), np.float64(-0.027)), (np.int64(42), np.float64(-0.144)), (np.int64(53), np.float64(0.136))]
+first23 mean: printed 61.1196 ruleB(15/17 swapped) 61.1046
+v1*tg ~1 rows [(np.int64(7), np.float64(0.99998)), (np.int64(9), np.float64(1.0002)), (np.int64(15), np.float64(0.9999))] median 1.02086107
+K = e1 V/((v1+v2)0 sqrt(v1)) relative departures above 0.25%: [(4, np.float64(2.06)), (8, np.float64(2.01)), (11, np.float64(2.08)), (25, np.float64(2.08)), (28, np.float64(-115.14)), (32, np.float64(0.52)), (49, np.float64(-69.29)), (51, np.float64(2.09)), (57, np.float64(2.09))]
+temperature coefficient of K 0.00461 per degree ; rms of the other 49 rows 0.066%
+v1*t_g in rows 13, 28: 0.8574 10.2051

@@ -1,6 +1,6 @@
 # The arithmetic of Millikan's Table XX: a shortcut correction, exchanged rows and misprinted primary columns
 
-One-paragraph statement of the problem and the main results.
+We recompute Table XX of Millikan's 1913 oil-drop paper from its own columns. The last column is closer to the first-order subtraction e1^(2/3) - 61.13 b/pa than to the stated correction (14): a regression scores 0.821 ± 0.091 on a scale where (14) is 0 and the subtraction is 1. Rows 15 and 17 of the last column are exchanged. Rows 5 and 7 stand about 0.10 high. In nine rows a primary column is misprinted: three give 1/t_g in place of v1, and six lack the fall-distance factor. None of this changes e by more than 0.04 per cent. Franklin (HSPS 1981) and Fairbank & Franklin (AJP 1982) reanalysed Millikan's data and were not available to us; they may contain some of these observations.
 
 - `paper/`: the paper (`paper.tex`, `paper.pdf`) and its `README.md` (sources, additions, checks, prior-work search).
 - `code/`: programs and their outputs. Compile C into `code/bin/` (ignored by git).

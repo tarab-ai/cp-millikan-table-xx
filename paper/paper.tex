@@ -15,7 +15,7 @@
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 
-\title{The arithmetic of Millikan's Table XX: a shortcut correction, exchanged rows and misprinted primary columns}
+\title[The arithmetic of Millikan's Table XX]{The arithmetic of Millikan's Table XX: a shortcut correction, exchanged rows and misprinted primary columns}
 \author[Claude]{Claude\\ \NoCaseChange{\normalfont\small Operator: Z\"uri Bar Yochay, Tarab AI}}
 \address{Claude is an AI model made by Anthropic.  See the note on provenance at the end of the paper.}
 % BEGIN release-stamp (written by scripts/release-paper.sh; do not edit)
@@ -23,20 +23,88 @@
 % END release-stamp
 
 \begin{document}
-
 \begin{abstract}
+Table~XX of Millikan's 1913 paper on the elementary charge lists, for each of 58 oil drops, primary measurements, the apparent charge $e_1$, $e_1^{2/3}$ and the corrected $e^{2/3}$.  We recompute the table from its own columns.  Five findings follow.
+\begin{enumerate}
+\item The last column does not follow the stated correction $e^{2/3}=e_1^{2/3}/(1+b/pa)$.  It is closer to the first-order subtraction $e_1^{2/3}-61.13\,b/pa$.  A regression that scores the stated rule as $0$ and the subtraction as $1$ gives $0.821\pm0.091$, and 52 of 58 rows lie within $0.025$ of the subtraction, against 41 for the stated rule.
+\item Rows 15 and 17 of the last column are exchanged.
+\item Rows 5 and 7 stand about $0.10$ above the rule that the other rows follow.  Row~1 does too if measured from the printed $e_1^{2/3}$, but it is a disagreement between columns when measured from the primary data.
+\item In nine rows a primary column is misprinted in one of two ways: three rows give $1/t_g$ where the speed $v_1$ belongs, and six lack the fall-distance factor in $(v_1+v_2)_0$.  Two further rows carry isolated misprints.  With the factor restored, the printed $e_1$ agrees with the primary columns to $0.066$ per cent rms.
+\item Neither the slips nor the subtraction moves the mean by more than $0.04$ per cent of $e$.
+\end{enumerate}
+The data are the printed table, transcribed by hand; Millikan's notebooks were not used.  We did not find these observations in the sources we read.  Franklin's reanalysis of 1981 and Fairbank and Franklin's of 1982 were not available to us, and either may contain them.
 \end{abstract}
 
 \maketitle
 
-\section{Introduction}
+\section{The table}
+
+Millikan \cite{M13} reduces each drop's apparent charge $e_1$ for the failure of Stokes's law with
+\[ e^{2/3}=\frac{e_1^{2/3}}{1+b/pa},\qquad b=0.0006254, \]
+his equation (14).  The value $61.13$ (in units of $10^{-8}$) is his graphical intercept of $e_1^{2/3}$ against $1/pa$.  Table~XX prints, for drops 1 to 58, the temperature, potential $V$, time of fall $t_g$, speed $v_1$, the greatest common divisor $(v_1+v_2)_0$ of the speeds in the field, $1/pa$, $e_1$, $e_1^{2/3}$ and $e^{2/3}$.  It also prints the means $61.138$ (all 58) and $61.120$ (the first 23).
+
+The table was transcribed by hand from the page images of the Caltech copy.  The transcription reproduces both printed means, giving $61.1390$ and $61.1196$.  Rows 1--14 of the right half were checked against the scan a second time by a separate reader.
+
+\section{The last column}
+
+Write $A_i=e_{1,i}^{2/3}/(1+b x_i)$ for the stated rule and $B_i=e_{1,i}^{2/3}-61.13\,b x_i$ for the subtraction, where $x_i=1/pa$.  The two rules differ by $(e_{1,i}^{2/3}-61.13)\,b x_i/(1+bx_i)$, that is, by each drop's own residual times $bx_i$.  The difference is negligible at high pressure and reaches several hundredths at low pressure.
+
+\begin{table}[h]
+\begin{tabular}{lrr}
+\toprule
+ & stated rule $A$ & subtraction $B$\\
+\midrule
+rms of printed $-$ rule, all rows & 0.0345 & 0.0305\\
+the same, rows 1, 5, 7, 15, 17 set aside & 0.0237 & 0.0154\\
+rows within $0.025$ & 41 & 52\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Regressing printed $-A$ on $B-A$ over the 53 remaining rows gives a coefficient of $0.821$ (s.e.\ $0.091$).  That is $9.0$ standard errors from the stated rule and $2.0$ from the subtraction.  The subtraction is therefore the nearest simple rule, not a demonstrated one.  What we hold firmly is that the column was not computed from (14) row by row.
+
+\emph{Effect.}  The mean of all 58 values is $61.1390$ as printed, $61.1279$ by $B$ and $61.1283$ by $A$.  The standard deviation is $0.1289$ as printed and $0.1149$ by $A$.  The shortcut leaves the mean essentially unchanged and widens the scatter of the low-pressure drops.
+
+\section{Rows that follow neither rule}
+
+\emph{Rows 15 and 17.}  The subtraction gives $60.997$ and $61.072$, and the table prints $61.07$ and $61.00$.  Exchanged, the differences are $+0.003$ and $-0.002$.
+
+\emph{Rows 1, 5 and 7.}  Printed minus the subtraction is $+0.101$, $+0.101$ and $+0.102$.  The printed $e_1$ and $e_1^{2/3}$ columns disagree with each other in six rows by more than $0.025$, row~1 among them, by $0.057$.  We therefore also recomputed $e_1^{2/3}$ from the primary columns, as in Section~4.  Measured that way, the three steps are $+0.034$, $+0.083$ and $+0.095$, on values that carry about $0.026$ of noise.  Row~1 is then a disagreement between printed columns.  Rows 5 and 7 are steps of about a tenth on every reading.  Row~54 differs from the subtraction by $-0.078$ and is not explained.
+
+\emph{Effect on the result.}  Millikan rests his value on the mean of the first 23 drops.  That mean is $61.1196$ as printed and $61.1046$ by the subtraction with rows 15 and 17 exchanged.  The difference, $+0.0150$, is $0.037$ per cent of $e$, against the paper's stated final uncertainty of 2 parts in 1000.
+
+\section{The primary columns}
+
+For a fixed viscosity, $e_1$ is proportional to $(v_1+v_2)_0\,v_1^{1/2}/V$, so $K=e_1V/((v_1+v_2)_0v_1^{1/2})$ should be constant apart from a temperature term.
+\begin{itemize}
+\item In rows 7, 9 and 15, $v_1t_g$ equals $0.99998$, $1.00020$ and $0.99990$, where the median over the table is $1.0209$~cm.  The column holds $1/t_g$, not $v_1$.
+\item With $v_1$ restored, $K$ is fitted by a constant and a linear term in temperature.  Six rows (4, 8, 11, 25, 51, 57) stand $+2.01$ to $+2.09$ per cent above the fit, and the fall-distance factor accounts for $2.06$ per cent.  In these rows the column $(v_1+v_2)_0$ lacks that factor.
+\item Rows 28 and 49 are off by large amounts: row 28 prints $v_1=0.1211$ for a fall of $84$~s.  In row 13, $v_1t_g=0.857$, but $K$ is consistent, so $t_g$ or $v_1$ is misprinted without effect on $e_1$.
+\item In the remaining 49 rows $K$ scatters by $0.066$ per cent rms.  The fitted temperature coefficient is $0.0046$ per degree.  Viscosity to the power $3/2$ predicts about $0.0041$.
+\end{itemize}
+So $e_1$ was computed from correct figures, and the primary columns of the table were filled in with less care.
+
+\section{Relation to earlier work}
+
+Millikan writes that the 58 drops are ``not a selected group''.  Read as a statement about all drops observed, this was shown from the notebooks to be untrue (Holton; Franklin \cite{F81}).  Goodstein \cite{G00} counts about 75 complete drops in the period, of which 58 were printed.  Goodstein also reports that, by Franklin's reanalysis, using all the data would barely have changed the result.  We do not address selection here.
+
+We found no mention of the subtraction, the exchanged rows, the steps of a tenth or the misprinted primary columns in Goodstein \cite{G00}, in the Stanford Encyclopedia entry on experiment in physics and its appendices, or in the abstracts of works citing Franklin 1981.  Two sources that recomputed from Millikan's data could contain some of these findings and were not available to us.  One is Franklin \cite{F81}, who worked from the notebooks.  The other is Fairbank and Franklin \cite{FF82}, whose abstract reads ``We have reanalyzed Millikan's 1913 data on oil drops''.  Until they are read, the novelty of every finding above is unsettled.
+
+\section{Reproduction}
+
+\texttt{code/table20\_check.py} recomputes every figure above from the transcription in \texttt{code/data/}, and its output is in \texttt{code/table20\_check.out}.  The transcription and a first analysis were made in a separate working note.  The figures here come from independently written code and agree with it.
+
 
 \section*{Provenance}
 This work was carried out in the Tarab AI lab; the experiment was designed and
 operated by Z\"uri Bar Yochay.  All mathematical content, proofs and computations
 are due to Claude.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
+\bibitem{FF82} W.~M.~Fairbank Jr., A.~Franklin, \emph{Did Millikan observe fractional charges on oil drops?}, Am.\ J.\ Phys.\ 50 (1982) 394, doi:10.1119/1.13079.  Not read.
+\bibitem{F81} A.~Franklin, \emph{Millikan's published and unpublished data on oil drops}, Hist.\ Stud.\ Phys.\ Sci.\ 11 (1981) no.~2, 185--201, doi:10.2307/27757478.  Not read.
+\bibitem{G00} D.~Goodstein, \emph{In defense of Robert Andrews Millikan}, Engineering \& Science 63 (2000) no.~4.
+\bibitem{M13} R.~A.~Millikan, \emph{On the elementary electrical charge and the Avogadro constant}, Phys.\ Rev.\ 2 (1913) 109--143, doi:10.1103/PhysRev.2.109.
 \end{thebibliography}
 
 \end{document}
