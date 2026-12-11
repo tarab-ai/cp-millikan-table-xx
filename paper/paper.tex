@@ -4,6 +4,9 @@
 \usepackage[utf8]{inputenc}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{shapes.misc}
 \usepackage[hidelinks]{hyperref}
 
 \newtheorem{theorem}{Theorem}
@@ -72,6 +75,143 @@ Regressing printed $-A$ on $B-A$ over the 53 remaining rows gives a coefficient 
 \emph{Rows 1, 5 and 7.}  Printed minus the subtraction is $+0.101$, $+0.101$ and $+0.102$.  The printed $e_1$ and $e_1^{2/3}$ columns disagree with each other in six rows by more than $0.025$, row~1 among them, by $0.057$.  We therefore also recomputed $e_1^{2/3}$ from the primary columns, as in Section~4.  Measured that way, the three steps are $+0.034$, $+0.083$ and $+0.095$, on values that carry about $0.026$ of noise.  Row~1 is then a disagreement between printed columns.  Rows 5 and 7 are steps of about a tenth on every reading.  Row~54 differs from the subtraction by $-0.078$ and is not explained.
 
 \emph{Effect on the result.}  Millikan rests his value on the mean of the first 23 drops.  That mean is $61.1196$ as printed and $61.1046$ by the subtraction with rows 15 and 17 exchanged.  The difference, $+0.0150$, is $0.037$ per cent of $e$, against the paper's stated final uncertainty of 2 parts in 1000.
+
+Figure~\ref{fig:mil} shows both comparisons row by row.
+
+\begin{figure}[ht]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm,font=\footnotesize]
+\draw (0,-1.8) rectangle (11.5,1.6); \draw[gray!60] (0,0) -- (11.5,0);
+\draw (0.000,-1.8) -- ++(0,0.08) node[below=2pt]{$0$};
+\draw (1.769,-1.8) -- ++(0,0.08) node[below=2pt]{$100$};
+\draw (3.538,-1.8) -- ++(0,0.08) node[below=2pt]{$200$};
+\draw (5.308,-1.8) -- ++(0,0.08) node[below=2pt]{$300$};
+\draw (7.077,-1.8) -- ++(0,0.08) node[below=2pt]{$400$};
+\draw (8.846,-1.8) -- ++(0,0.08) node[below=2pt]{$500$};
+\draw (10.615,-1.8) -- ++(0,0.08) node[below=2pt]{$600$};
+\draw (0,-1.200) -- ++(0.08,0) node[left=3pt]{$-0.10$};
+\draw (0,0) -- ++(0.08,0) node[left=3pt]{$0$};
+\draw (0,1.200) -- ++(0.08,0) node[left=3pt]{$+0.10$};
+\draw (0.398,0.015) node[cross out,draw,inner sep=1.1pt,gray]{};
+\fill (0.398,1.211) circle (1.6pt) node[above right=-1pt]{\scriptsize 1};
+\draw (0.723,-0.038) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (0.723,0.021) circle (1.3pt);
+\draw (0.794,0.031) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (0.794,0.070) circle (1.3pt);
+\draw (0.812,-0.038) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (0.812,-0.053) circle (1.3pt);
+\draw (0.829,0.035) node[cross out,draw,inner sep=1.1pt,gray]{};
+\fill (0.829,1.213) circle (1.6pt) node[below=1pt]{\scriptsize 5};
+\draw (0.851,0.014) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (0.851,-0.009) circle (1.3pt);
+\draw (0.857,0.057) node[cross out,draw,inner sep=1.1pt,gray]{};
+\fill (0.857,1.223) circle (1.6pt) node[above right=-1pt]{\scriptsize 7};
+\draw (0.876,-0.035) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (0.876,0.038) circle (1.3pt);
+\draw (0.915,-0.008) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (0.915,-0.028) circle (1.3pt);
+\draw (0.957,0.046) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (0.957,0.095) circle (1.3pt);
+\draw (0.982,0.053) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (0.982,0.031) circle (1.3pt);
+\draw (0.993,0.015) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (0.993,0.080) circle (1.3pt);
+\draw (1.060,0.031) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (1.060,0.019) circle (1.3pt);
+\draw (1.075,-0.034) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (1.075,0.044) circle (1.3pt);
+\draw (1.080,0.059) node[cross out,draw,inner sep=1.1pt,gray]{};
+\fill (1.080,0.879) circle (1.6pt) node[above right=-1pt]{\scriptsize 15};
+\draw (1.085,-0.029) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (1.085,0.176) circle (1.3pt);
+\draw (1.091,0.026) node[cross out,draw,inner sep=1.1pt,gray]{};
+\fill (1.091,-0.859) circle (1.6pt) node[above right=-1pt]{\scriptsize 17};
+\draw (1.269,0.027) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (1.269,0.032) circle (1.3pt);
+\draw (1.323,-0.006) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (1.323,-0.258) circle (1.3pt);
+\draw (1.387,-0.052) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (1.387,0.087) circle (1.3pt);
+\draw (1.505,0.014) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (1.505,0.032) circle (1.3pt);
+\draw (1.569,0.076) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (1.569,0.013) circle (1.3pt);
+\draw (1.581,-0.028) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (1.581,0.071) circle (1.3pt);
+\draw (1.801,-0.157) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (1.801,0.023) circle (1.3pt);
+\draw (1.897,-0.039) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (1.897,0.220) circle (1.3pt);
+\draw (2.201,-0.151) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (2.201,0.071) circle (1.3pt);
+\draw (2.307,-0.040) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (2.307,0.063) circle (1.3pt);
+\draw (2.305,-0.026) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (2.305,0.018) circle (1.3pt);
+\draw (2.774,-0.252) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (2.774,0.055) circle (1.3pt);
+\draw (2.834,0.081) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (2.834,0.055) circle (1.3pt);
+\draw (3.123,-0.289) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (3.123,0.093) circle (1.3pt);
+\draw (3.450,-0.111) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (3.450,0.060) circle (1.3pt);
+\draw (3.478,0.008) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (3.478,0.074) circle (1.3pt);
+\draw (3.535,-0.095) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (3.535,-0.018) circle (1.3pt);
+\draw (3.707,0.096) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (3.707,0.112) circle (1.3pt);
+\draw (3.928,-0.136) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (3.928,0.087) circle (1.3pt);
+\draw (4.025,0.161) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (4.025,0.090) circle (1.3pt);
+\draw (4.379,-0.029) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (4.379,0.145) circle (1.3pt);
+\draw (4.455,0.566) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (4.455,0.078) circle (1.3pt);
+\draw (4.924,0.088) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (4.924,0.115) circle (1.3pt);
+\draw (5.124,0.316) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (5.124,0.139) circle (1.3pt);
+\draw (5.463,-0.203) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (5.463,0.068) circle (1.3pt);
+\draw (5.502,0.371) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (5.502,0.117) circle (1.3pt);
+\draw (6.380,0.322) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (6.380,0.192) circle (1.3pt);
+\draw (6.444,-0.548) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (6.444,0.163) circle (1.3pt);
+\draw (7.135,-0.390) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (7.135,0.101) circle (1.3pt);
+\draw (7.657,0.042) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (7.657,0.195) circle (1.3pt);
+\draw (7.675,-0.347) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (7.675,0.174) circle (1.3pt);
+\draw (7.940,-0.190) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (7.940,0.215) circle (1.3pt);
+\draw (8.257,0.820) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (8.257,0.267) circle (1.3pt);
+\draw (8.328,0.287) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (8.328,0.182) circle (1.3pt);
+\draw (8.820,-0.605) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (8.820,0.216) circle (1.3pt);
+\draw (9.754,0.051) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (9.754,0.199) circle (1.3pt);
+\draw (10.400,-0.413) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (10.400,-0.936) circle (1.3pt);
+\draw (10.465,-0.248) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (10.465,0.162) circle (1.3pt);
+\draw (10.867,0.138) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (10.867,0.256) circle (1.3pt);
+\draw (10.964,0.944) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (10.964,0.259) circle (1.3pt);
+\draw (10.973,0.036) node[cross out,draw,inner sep=1.1pt,gray]{};
+\draw[fill=white] (10.973,0.248) circle (1.3pt);
+\node at (5.75,-2.45) {$1/pa$}; \node[rotate=90] at (-1.45,-0.1) {difference from $e_1^{2/3}-61.13\,b/pa$};\end{tikzpicture}}
+\caption{Printed $e^{2/3}$ minus the subtraction $e_1^{2/3}-61.13\,b/pa$ for the 58 drops (circles; rows 1, 5, 7, 15, 17 filled and numbered), and the stated rule (14) minus the subtraction (crosses).  The printed column follows the subtraction; the crosses show how far (14) row by row would have departed from it.}\label{fig:mil}
+\end{figure}
 
 \section{The primary columns}
 
